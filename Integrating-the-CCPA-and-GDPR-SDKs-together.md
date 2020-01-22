@@ -1,5 +1,7 @@
 # Working Example with GDPR SDK example
 
+GDPR version >= 4.0.1 | CCPA version >= 1.1.0
+
 ```java
 public class MainActivity extends AppCompatActivity {
     private static final String TAG = "MainActivity";
